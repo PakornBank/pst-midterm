@@ -1,0 +1,181 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - link [ref=e4] [cursor=pointer]:
+        - /url: https://demoqa.com
+        - img [ref=e5]
+    - generic [ref=e8]:
+      - generic [ref=e11]:
+        - generic [ref=e14] [cursor=pointer]:
+          - generic [ref=e15]:
+            - img [ref=e17]
+            - text: Elements
+          - img [ref=e22]
+        - generic [ref=e24]:
+          - generic [ref=e26] [cursor=pointer]:
+            - generic [ref=e27]:
+              - img [ref=e29]
+              - text: Forms
+            - img [ref=e35]
+          - list [ref=e38]:
+            - listitem [ref=e39] [cursor=pointer]:
+              - link "Practice Form" [ref=e40]:
+                - /url: /automation-practice-form
+                - img [ref=e41]
+                - text: Practice Form
+        - generic [ref=e45] [cursor=pointer]:
+          - generic [ref=e46]:
+            - img [ref=e48]
+            - text: Alerts, Frame & Windows
+          - img [ref=e53]
+        - generic [ref=e57] [cursor=pointer]:
+          - generic [ref=e58]:
+            - img [ref=e60]
+            - text: Widgets
+          - img [ref=e66]
+        - generic [ref=e70] [cursor=pointer]:
+          - generic [ref=e71]:
+            - img [ref=e73]
+            - text: Interactions
+          - img [ref=e78]
+        - generic [ref=e82] [cursor=pointer]:
+          - generic [ref=e83]:
+            - img [ref=e85]
+            - text: Book Store Application
+          - img [ref=e90]
+      - generic [ref=e92]:
+        - generic [ref=e93]:
+          - heading "Practice Form" [level=1] [ref=e94]
+          - heading "Student Registration Form" [level=5] [ref=e95]
+          - generic [ref=e96]:
+            - generic [ref=e97]:
+              - generic [ref=e99]: Name
+              - textbox "First Name" [ref=e101]: Nisita
+              - textbox "Last Name" [ref=e103]: Tester
+            - generic [ref=e104]:
+              - generic [ref=e106]: Email
+              - textbox "name@example.com" [ref=e108]
+            - generic [ref=e109]:
+              - generic [ref=e110]: Gender
+              - generic [ref=e111]:
+                - generic [ref=e112]:
+                  - radio "Male" [ref=e113]
+                  - generic [ref=e114]: Male
+                - generic [ref=e115]:
+                  - radio "Female" [checked] [ref=e116]
+                  - generic [ref=e117]: Female
+                - generic [ref=e118]:
+                  - radio "Other" [ref=e119]
+                  - generic [ref=e120]: Other
+            - generic [ref=e121]:
+              - generic [ref=e123]: Mobile(10 Digits)
+              - textbox "Mobile Number" [ref=e125]: "0891234567"
+            - generic [ref=e126]:
+              - generic [ref=e128]: Date of Birth
+              - textbox [ref=e132]: 05 Mar 2026
+            - generic [ref=e133]:
+              - generic [ref=e135]: Subjects
+              - generic [ref=e137]:
+                - log [ref=e139]
+                - combobox [ref=e143]
+            - generic [ref=e146]:
+              - generic [ref=e148]: Hobbies
+              - generic [ref=e149]:
+                - generic [ref=e150]:
+                  - checkbox "Sports" [ref=e151]
+                  - generic [ref=e152]: Sports
+                - generic [ref=e153]:
+                  - checkbox "Reading" [ref=e154]
+                  - generic [ref=e155]: Reading
+                - generic [ref=e156]:
+                  - checkbox "Music" [ref=e157]
+                  - generic [ref=e158]: Music
+            - generic [ref=e159]:
+              - generic [ref=e161]: Picture
+              - button "Choose File" [ref=e163] [cursor=pointer]
+            - generic [ref=e164]:
+              - generic [ref=e166]: Current Address
+              - textbox "Current Address" [ref=e168]
+            - generic [ref=e169]:
+              - generic [ref=e171]: State and City
+              - generic [ref=e173]:
+                - log [ref=e175]
+                - generic [ref=e176]:
+                  - generic [ref=e177]:
+                    - generic [ref=e178]: Select State
+                    - combobox [ref=e180]
+                  - img [ref=e184]
+              - generic [ref=e186]:
+                - generic:
+                  - log
+                  - generic:
+                    - generic:
+                      - generic: Select City
+                    - generic:
+                      - generic:
+                        - img
+            - button "Submit" [ref=e189] [cursor=pointer]
+        - iframe [ref=e193]:
+          - generic [ref=f6e2]:
+            - link "Advertisement" [ref=f6e4] [cursor=pointer]:
+              - /url: https://ad.doubleclick.net/pcs/click?xai=AKAOjsuTnWFHDD8d7XyFtr-wtvcSjU_ManTtJwQ-NtlBTYtZWzbICNI6eR1XpRd-FWbaSw63I5g9qPzRnjZGI5ONdwCQkxcIt8FA4mCED5FqeZ_jKlHSxOGI6sJMMq0IG_fx_d_LWazfwfsJiyAo6QsdThu2KwbjPYssDNhjH5yjt3EXknJ9kBwSausaqSGN3Q30y9drTvBJRTJnbQDJtv3Ke7aF7BNF10y4feBXxTN9PMl_fRdO7tFbfYUhxAMdWTB7V_Cg-vyPmMiumdYCOrlN8BwohzaPu02J4ZtAg5540RlEdlfOe2TU9xDUeSSuZkIJ2IHVz6p18qQy4-bkJ3BahCNEFOgX9VIJAZcFgKrsm511urwRwxQ0LNOyblHB2e9-I9FwTYThTvjLCpSzaNxEFRI4ASaIRUNr50DzFizQAoL_sVA68Kd03S3KaYEGUZhIzwghQTkBtP49VTtFbOSpAmHEIRrt-J4wjiVUkuAzdjljmRttYlr6yoEKhUJw6EZDXtmeENHV3HeCNTHmATBL69ahlRQSRCsf44f4Y40eVksRnoVctBeeDZffFeIoG6aJepbjWj9daSdJtY_2gdUP5nh2fNz71f5cZ_936h5lI2zkcUxe8i9hIxJBuZzgHX4T9NPSpx-WsOJN--L5oADvaTMxii4PFXB5HnDmzg0rWQxP5fAmzqPIHNodMPSeCsFnnHuNRAnSm-m51smO7rO-RiWdoqfh8iD4Npio8AxDEV5PPwhAcm3mPfC_NSdO5dD_geY6eFteaB99AQZllniSeFFg4mkAFVDe34fYx2ezhhpxOZRs-stcC0swSIBglnnIVbJtqpF00YTwOUd2-Zz_g9GPk8GgJza1blHimZ1v2txszVcorljbM7pOTobOdkgb_8KBNK_hRHf2ubuImiehXEM5edkV_3W71-hBHsB54u8zkn5tUX0zQ5MFWhhycp5QJXUcaCx5gUyirxS8oNx_Csl04GqnJARrx12FAFJrbouqGzu0dtA12Vb_MT5demUl8ywKrPpZp2wyCvOaQveafKJQTJjA6NkqOq17FS-fHIsiAY0a_lzSWGIzpn4QZfp422twACUKn8V4i_ZAK5wSsQzbVXK91NBgPXk5yMeMIRUjNy1aMLNq9YXnEtYpwXOVgpi2HXxcHsd6Tw-qSRESmMWAl1EEx-qLRSaq0yn397spA4BszD2vFDXlqiMnl9ymCgN40LSF-Jr6M_cSZxlV1BAvPBKgMkBWpUSdrjXdHhNGBypFWKA1VcF4RaNSLqV68bN82R7VnfGtIdTHV9progqa8HomAi2dvHyvCZB6xEv8cgGiAuYwoFQ7Ttcqgfx2IpzjL_YUYt5yrlum4CwJcbbHY_Ht49-wwFDHiMy41dpelP7lr8JfMjjKXnKMP54qYAmNoEP_DRYmZJYTb2HbDj8LjhPdzKTaQ_wHvzPmCcehKkJLQCQJFsdZM-7dX3sY9tRLsL56PdqK2YfmAt4J7L1T974EvJlL2TYjB-4t51bVApXmQvfjcrzSyxFOf1N7XKyzvkZ7XwpTK5B4r55m5Lx4qvvKkLqm8lm9XL0LG6vqvXOteC0n7_eignptajselorp5WdHCXcthi_bwwPSKZTqK-ahcOfy-hsSVOu4JflJLbdwPmnuhyxy-gMfjHgrXmW6RFUmd-X9Oha8eR8qL3XL-aMv-JpB2YwaWOAzz0o_ykfgWQpvDfB8u2ekAm5gMXes7iyBIVoZ_xu3eytvwjx-nj1pXFQYFT_oSVypA9d0HEBuE3JRwuyB7-rnOV7Xvig6C28aaWikgH3qqLjka3BOKxtw6C7fxvTRX-65cMfAiP1EfiURx1EUr0LsxXMqCKLceMlKqew8aFCt4Rcg9bJYQcLD93enJjCGVZfmbvORipsJK8DG7b_-Y5V90Nn_QpkcSTZzFH4kgMX_0SK6PhMyaQkifToTMEGQdw5G_bP1pez6Lc4IaCF6tvwVm-5_1Q&sai=AMfl-YRthyl-MjY329g5cvh-KA6Ff0VlK5ORtirwEDwOgIrHbgI7JIWIryQeQpfgTq3hNdgValfAK3ywsjDdae_GAzqI2jFyYT9KIVsbwn1TeMbIJf4zlLsuXCN60yWLqBnMJbpydurSR180-1LO925IOPx5tbhfJqvOndWYSZKGf3I8ZBRbil9nIga2nDgNIO2SG--JwjTswUDS6bEyEo4JyBMZxkGLZWzG-ymZIsNu_cABioZDTAelTI4yhxiVTqeReguuTb2rEllL3XqKeXvbHfmih7w8Bf3j-0CKfrZ9Y5sZUfcqNIrELJFSJM2w9ZZ3ZKjhfjGOxfJTBq3VtxX0EmYyNuZlroXCZ8YHM7BY8MTS5ZhldCgJHS6BfUNg7PANDN8b9jzw8eXYJu_3yhFPlX2GyV_fe7kABerAaOeA1iT7bMHPX4dGSjRyodwtOsqKM-OHYY2P-KmGhRPL43zjZzYtmWp6vRjbm3SqMag1VGNYeswYnqt40t5OBzvBU0mnpsEnoyOdfTpftPWztvn3PoM0OTH-Q_lVRzxXB5M0JWpZWa-LCrJHk02ANbb7o4QBiKbsb9lf1t0eOL0HG5NkaciYlIoX6XMvSPvPDj80SQC8ktc9lmKZRHPXGR84nJaQEUNMkE__0GQ_MvIoDrcyane1rmbGEXwDNUs5lPTGJ8N7k14IX0fdWPwJBiV7bimN&sig=Cg0ArKJSzHUnx6RR2pjd&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9maXZlcnIuY29t&urlfix=1&adurl=https://www.fiverr.com/categories/business%3Fsource%3Dcategory_tree%3Futm_source%3Ddv360%26utm_medium%3Ddisplay%26utm_campaign%3Ddv_ge-row_crt-all_dv-desktop-performance%26utm_term%3Ddv_ge-row_display%26utm_content%3Dbusiness-software-manager-mar%5Esoftware-managed-pink_970X250%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D22149406501
+              - img "Advertisement" [ref=f6e5]
+            - generic [ref=f6e6]:
+              - generic:
+                - img [ref=f6e10] [cursor=pointer]
+                - button [ref=f6e12] [cursor=pointer]:
+                  - img [ref=f6e13]
+      - iframe [ref=e201]:
+        - generic [ref=f11e2]:
+          - link "Advertisement" [ref=f11e4] [cursor=pointer]:
+            - /url: https://ad.doubleclick.net/pcs/click?xai=AKAOjssPmiXw57JkwaQT9bnWcsxa2zsZAL9ikUcJyykBkn_xdRIFwtZ0DVZfQNbEcZz3q_KojpZvW3mTf-75GOwJyfILoX7SV3JtxEk1m3bETNOw5j4uCuBBlSSAr85lcQn6f_oddHYxPXgdf4_jv1bF2JGnp04bwsmZ59Q5M-N-vuk5ik7iF9umvTeBRTa_t7q8CDaOGg7tC35z0oG0V3tBfZukUzFpnWTvNTjMjJjARiaoNNSB3Vol4o8hgtwivMvRBmnWIsUeJHUkGccVPi1j6G0t4Kofftbew8Q2bLkPHsDRiFUZkEahRqrR3yPIfH4NFgYQ5PrKLHXIGOPNrXcTcA2BGi50N52zLx3wxem8doDpEMrXW5DsvNudAhkVvdD-PG0GJFb6iAqSv5yqsRO-VRFJwmIs_l_r3iDm-HVMIcMZxhRQ2kKBO--uDsxSKxiCGD13mHqt0a6Me3FWAy36XlJ79amK-6ioCovrxOP3dz7Dxx4i8gD_tQV2cOszNsc6oFfVe_lO-xSZIGl0yahR4xMT4ltW7KCJ1e7umstzC-KXerm5HeOVM8sXk66k4BQ0hDE8T9FY-m2ABMYksPnCTBRC2CB3QS5R0g21lmhV3G4_N38dVyGD-QuT9Q3jGLdY1P8Ca107PT7pKRP72CNEb2nnJ42b1a54FFOa7O5RdH9E0avAKWt3j0xb6h5gvhW-JPrTyUIYiZgyCg9qgZkLfzcWyNibHwCiS2TwYo2UF6W3If7mgNOrd4nU4QC87syBWuAI92jjGaBIugxNe9lzOrNKpfdycrP91DWvIepBlztYzU6DlMXDs6jiJ7j8BL4VsC9zxjDnPcQKa9p-EPxW4Q0xbLF5Y1hTKatKkhzsGp98-dB8hHI-zZlMp3-nHCMcoKnCSaU0-gregL0S8jdUg9JVvHVIpiFAngz9t2lxYEBm81vYVGwV03_IjSyESVgXwSOVjQLxd7ciDDZw54KwIISBmdq3wfdSTkbl4cyy6_rnyK1xmK6qfPsX1HNTWsQwVpGFZ3FCop-dfgHsRw6DgbB5EiWcU6MJL01lwHlRlnOoFHbvXeRxb-oQutwfQ25ONpR9-PZbcf4WAGqApthEw2cgB46S5HH4i-nTD88hJBBDvieJUEyVcMVjoVp5ZSf___NxX7dafaSKg0TbjpMcY0BauQXKWogNMcDASgnGM0m1LpuF4W8zUtclJCV5fpFNfuYyBQuc4y1-AktOOTtemPNTmeV3djPON11IBMFxRJWIlwz6u7n2Tk0u3D1kY3QmlOoDUz-gtr16GTscMtt3sIp7zZdeH92DclgOhSccHqDZrqE3QnykJMYlfpfgrFG9vAaskjrCuCJS2F8H8zprnfBJ2W_M_5v4mRDlImOWVNQmx33zebk2FQgvuHTovaLX2BeM09knUXWLZXVskgXPy6wwN4wId3cZtUnxW2WBjTmHm6hLheKrefsSMwDgFpf2xOIaHidWbZqDo7fVt2AInE_ZjS_OLxKrkK-634Kf_SpBzi9xkKFd2tEgszY7Z3Jnxc6nOrOo4FvQQ0KLPvg9bH-VXN5Yxim14YRXNw08hScEhbvP1mRkL4lt5rd7BV51sRqYxS-ZzORhPxxNTv_oGzH4q_4CMxIrNND4cZ5kEKoHCmmR2G2cH0X9hUb7_PcZlEnUsW1zu-H-OntO_FsCpG5Q8YlGl3YAduNawor8NYUXRiTBjFwNA7F3M2g8ibwYX3D1rkj-DgeH6KlWaotE4d6PIWqY8SgJM-O7g0mQVf3XiywGiottSNlMQ1gSxcOwdZS72qFimDi81iVzQsXehCfh3sqCu47mY838W8rGWkGPqg1Rvm6UIsOWfdAW07BzXbHIT70EVwT6m0pjsz6ewja0FVsnTY340-Tp7faCQ7zgh9voQKf0LGKwXdY_2or328xGNC-hzwiGFdZpR_sQFIhkZMH6kRX7DahWdUf4Tv3NA4sbQpJ8bHBgaR_HFCY-E1_5OHeKAqZ_Djsun2xNCoq5QvXADjn8wifNuIilOXctoA&sai=AMfl-YQADjR8GYktheIxBxwiUw_mQ8pt8a-vTuvEdofwd4J6WISCMpHPdLTjCEM2LWwyFT07j9ozTgcbj1hzTVlCQrflC0fU3_48UJw1HVC83PeWLY0HBPRppK66gf7L4MbBbSCmK34ncB_p0UMRl23cjETCKhppEdnLG_mIPMIb3bOXTNTvmRfLTMoIsWjbmowCL0lDheljL4i--1FxaVFJBLFCTeWC3py2-WDl5S8JIs3P6W7edCHz23u59xH4V0NUTgOTby18xS5QYBKhltq_nj2gwOwVd5IDR4yuNOqqemtUAZq_duFpKrrFeK0XE1372qh0-WnLo-UXCNNUcuiRw9Bdwuq2X2Fj4Ewo90kCkORG9FmNOptKRVQZLRzfIQgQXphjgfUaBtAbWLr2SdEOQxNUVMgIOeyLBoIfuOFIpISH9x8ksoKc5b7Jg4LK3Au7YjmyloW9F6q5Sn4uWKd2R5UMiAYzx9ri-MVmjtSrOAyT7DJNpJR0cvM5wqXtOVpFN9KSZQgzzgTpxF-AsmNTsMkotLNwEh6psLZZe5PH3rNPkE-ImIzhzjTCLAOk4nFPC83qb5h9cmdpbE64eVFrRTd6Rl6D8HwzXuN-e0Rw95tb6fykobjjzn6XzVkeL70eQjghEZa738i_sGdympBa7fRkH9X7ZMhpEPOA66cVMvleZcLQqyj-iLomnhPxwI3a&sig=Cg0ArKJSzF_Ch61w4oHc&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9maXZlcnIuY29t&urlfix=1&adurl=https://www.fiverr.com/categories/business%3Fsource%3Dcategory_tree%3Futm_source%3Ddv360%26utm_medium%3Ddisplay%26utm_campaign%3Ddv_ge-row_crt-all_dv-desktop-performance%26utm_term%3Ddv_ge-row_display%26utm_content%3Dbusiness-software-manager-mar%5Esoftware-managed-pink_300X250%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D22149407512
+            - img "Advertisement" [ref=f11e5]
+          - generic [ref=f11e6]:
+            - generic:
+              - img [ref=f11e10] [cursor=pointer]
+              - button [ref=f11e12] [cursor=pointer]:
+                - img [ref=f11e13]
+  - dialog "Thanks for submitting the form" [ref=e203]:
+    - generic [ref=e204]:
+      - generic [ref=e206]: Thanks for submitting the form
+      - table [ref=e209]:
+        - rowgroup [ref=e210]:
+          - row "Label Values" [ref=e211]:
+            - columnheader "Label" [ref=e212]
+            - columnheader "Values" [ref=e213]
+        - rowgroup [ref=e214]:
+          - row "Student Name Nisita Tester" [ref=e215]:
+            - cell "Student Name" [ref=e216]
+            - cell "Nisita Tester" [ref=e217]
+          - row "Student Email" [ref=e218]:
+            - cell "Student Email" [ref=e219]
+            - cell [ref=e220]
+          - row "Gender Female" [ref=e221]:
+            - cell "Gender" [ref=e222]
+            - cell "Female" [ref=e223]
+          - row "Mobile 0891234567" [ref=e224]:
+            - cell "Mobile" [ref=e225]
+            - cell "0891234567" [ref=e226]
+          - row "Date of Birth 05 March,2026" [ref=e227]:
+            - cell "Date of Birth" [ref=e228]
+            - cell "05 March,2026" [ref=e229]
+          - row "Subjects" [ref=e230]:
+            - cell "Subjects" [ref=e231]
+            - cell [ref=e232]
+          - row "Hobbies" [ref=e233]:
+            - cell "Hobbies" [ref=e234]
+            - cell [ref=e235]
+          - row "Picture" [ref=e236]:
+            - cell "Picture" [ref=e237]
+            - cell [ref=e238]
+          - row "Address" [ref=e239]:
+            - cell "Address" [ref=e240]
+            - cell [ref=e241]
+          - row "State and City" [ref=e242]:
+            - cell "State and City" [ref=e243]
+            - cell [ref=e244]
+      - button "Close" [active] [ref=e246] [cursor=pointer]
+```
